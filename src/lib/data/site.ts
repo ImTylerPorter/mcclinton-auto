@@ -150,11 +150,61 @@ export const servicesData: Record<string, { title: string; imageUrl: string | nu
 	]
 };
 
-/** Latest Carwise reviews with comments (shop page shows 999 reviews, 4.9 stars). Synced 2026-11-01. */
+/** Latest Carwise reviews with comments (shop page shows 1019 reviews, 4.9 stars). Synced 2026-12-01. Displaying the 13 newest reviews that include a written comment. */
 export const reviews: SiteReview[] = [
 	{
-		comment: "I have to say, McClinton staff were the most welcoming and friendly staff i have ever experienced at an Auto repair shop, and My 4-Runner looks great! I will definitely go back, if need be. Thank you!",
-		customerName: "Stephanie",
+		comment: "Looks fantastic! All is working as it should mechanically and electrically. Really appreciated the texted updates, and also the phone calls. Thanks again for everyone’s diligence and hard work, especially over a holiday weekend 🙂",
+		customerName: "Bruce",
+		carMake: "Toyota"
+	},
+	{
+		comment: "Truck was made good as new and Mclinton was very easy to deal with. If needed I would certainly deal with them again.",
+		customerName: "Eric",
+		carMake: "Ford"
+	},
+	{
+		comment: "Very professional and upfront about the repairs needed and performed.",
+		customerName: "Douglas",
+		carMake: "Ford"
+	},
+	{
+		comment: "The staff was friendly and kept me informed on the repair progress. My car looks like new. Thank you McCinton Auto.",
+		customerName: "Karen",
+		carMake: "Lincoln"
+	},
+	{
+		comment: "Incredible service",
+		customerName: "Andrew",
+		carMake: "Toyota"
+	},
+	{
+		comment: "Buen trabajo y buen trato personal .\n\nGreat jab!",
+		customerName: "Williams",
+		carMake: "Toyota"
+	},
+	{
+		comment: "The worked quickly and efficiently. Perfectly matched the paint and held good communication through",
+		customerName: "Hillary",
+		carMake: "Dodge"
+	},
+	{
+		comment: "The folks at McClinton Auto were fantastic. The work was done well and finished quickly. communication was great throughout\n\nIt is a bummer to be going through an insurance claim but the guys at the shop were the highlight of the entire process. So friendly and easy to deal with. Highly recommend",
+		customerName: "Briana",
+		carMake: "Toyota"
+	},
+	{
+		comment: "I appreciated the text updates. The staff are so friendly and easy to work with and my car looks brand new. They did a fantastic job from start to finish. Made my first experience amazing and if I ever need body work done again I will definitely go back!",
+		customerName: "Alicia",
+		carMake: "Honda"
+	},
+	{
+		comment: "This is the second time we have used your shop.we are very happy with your service\n\nTop notch",
+		customerName: "Vanessa",
+		carMake: "Toyota"
+	},
+	{
+		comment: "I couldn’t be more satisfied with the excellent work McClinton Auto Collision did on my RAV4! From start to finish, they kept me informed about the repair progress, and the finished results look fantastic. Thank you to the entire team for your professionalism, communication, and quality workmanship. Highly recommended!",
+		customerName: "Mohammad",
 		carMake: "Toyota"
 	},
 	{
@@ -163,60 +213,10 @@ export const reviews: SiteReview[] = [
 		carMake: "Ford"
 	},
 	{
-		comment: "They did a great job and were very nice . The painter was amazing, hopefully we don't have to go back but if we do we will go there.",
-		customerName: "Geri",
+		comment: "How to schedule good people?Good work with you , treat you like a family member and do great work\n\nVery polite employees that work there\nAnd always keeping in touch with you about your car and what they're doing and where it's at\n\nThey're very polite and very cheerful people there.They act like you're friend more than a business",
+		customerName: "Donald",
 		carMake: "Ford"
-	},
-	{
-		comment: "Great service, super friendly, I would definitely refer them",
-		customerName: "Kathleen",
-		carMake: "Mazda"
-	},
-	{
-		comment: "Thanks so much for your hard work! My car looks great.",
-		customerName: "Theodore",
-		carMake: "Chevrolet"
-	},
-	{
-		comment: "Did a great job, recommend them anytime.",
-		customerName: "Teresa",
-		carMake: "Honda"
-	},
-	{
-		comment: "McClinton’s went the extra mile to get my Honda CRV into new condition from the windshield forward. I can’t say enough to recommend this business to anyone needing repair work",
-		customerName: "John",
-		carMake: "Honda"
-	},
-	{
-		comment: "I would highly recommend McClinton , it was my first experience with them, and they were so friendly and easy to work with . Josh was great . Hopefully won't need to see them anytime soon, 😄 But if I do , that's where I will go Thank you",
-		customerName: "Susan",
-		carMake: "Volvo"
-	},
-	{
-		comment: "We would TOTALLY recommend McClinton Auto Collision. Full disclosure. We took our vehicle there twice on recommendation from our insurance company. We are very happy with our experience there.\n\nThe repairs to our Hyundai Tucson makes it like new again.\n\nIf I could give McClinton a higher score, I would. Their customer service is excellent!!",
-		customerName: "Darlene",
-		carMake: "Hyundai"
-	},
-	{
-		comment: "They were very thorough and kept me informed of the progress. They completed the repairs a week ahead of schedule.\n\nGreat work, staff was easy to work with. Kept me informed every step of the way.\n\nVery helpful.",
-		customerName: "Lisa",
-		carMake: "Chevrolet"
-	},
-	{
-		comment: "The Crew did a wonderful job fixing my rear bumper after getting rear ended. I got the car back 3 days earlier than expected. Everything looks brand new! They all rock 🤘🏼\n\nI would send a friend there\n\nWe are very happy with the outcome of the work done on my 2025 Chevy equinox! We even got the car back a couple day before the initial expected date it would be finished! Good job everyone!\n\nEverything was great, wonderful customer service",
-		customerName: "Daniel",
-		carMake: "Chevrolet"
-	},
-	{
-		comment: "Absolutely 10/10 experience. Very straightforward, professional and easy process.",
-		customerName: "Sheila",
-		carMake: "Kia"
-	},
-	{
-		comment: "You guys did an amazing job! The finish on my hood feels like polished glass. You guys are definitely the shop I will be recommending to my friends and family!",
-		customerName: "Garrett",
-		carMake: "Dodge"
-	},
+	}
 ];
 
 export const siteContent = {
