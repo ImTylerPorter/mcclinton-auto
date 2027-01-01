@@ -150,53 +150,73 @@ export const servicesData: Record<string, { title: string; imageUrl: string | nu
 	]
 };
 
-/** Latest Carwise plugin reviews (shop reports ~997; plugin lists these). Synced 2026-10-27. */
+/** Latest Carwise reviews with comments (shop page shows 1038 reviews, 4.9 stars). Synced 2027-01-01. Displaying the 13 newest reviews that include a written comment. */
 export const reviews: SiteReview[] = [
 	{
-		comment: "Great service, super friendly, I would definitely refer them",
-		customerName: "Kathleen",
-		carMake: "Mazda"
+		comment: "Excellent work, very organized communication and speedy repair thank you.",
+		customerName: "Joshua",
+		carMake: "Subaru"
 	},
 	{
-		comment: "Thanks so much for your hard work! My car looks great.",
-		customerName: "Theodore",
+		comment: "Bed came out lots higher than originally expected\n\nThey even got it done early!!! Thank you",
+		customerName: "Dennis",
+		carMake: "Toyota"
+	},
+	{
+		comment: "Always great service and quality. Thank you. Buck",
+		customerName: "Buck",
 		carMake: "Chevrolet"
 	},
 	{
-		comment: "I would highly recommend McClinton , it was my first experience with them, and they were so friendly and easy to work with . \nJosh was great . \nHopefully won't need to see them anytime soon, 😄\nBut if I do , that's where I will go \nThank you",
-		customerName: "Susan",
-		carMake: "Volvo"
+		comment: "Great customer service! Got it done quicker than expected!",
+		customerName: "Kyle",
+		carMake: "Ford"
 	},
 	{
-		comment: "Absolutely 10/10 experience. Very straightforward, professional and easy process.",
-		customerName: "Sheila",
-		carMake: "Kia"
+		comment: "Super nice and not condescending at all!",
+		customerName: "Alicia",
+		carMake: "Subaru"
 	},
 	{
-		comment: "You guys did an amazing job! The finish on my hood feels like polished glass. You guys are definitely the shop I will be recommending to my friends and family!",
-		customerName: "Garrett",
+		comment: "Always do.\n\nGreat work, as usual.\n\nGreat people and talented workers.",
+		customerName: "Susan J Equinoa & Jo",
+		carMake: "Hyundai"
+	},
+	{
+		comment: "Great job. Finished ahead of schedule. Great communication. Fair pricing",
+		customerName: "Verne",
+		carMake: "Honda"
+	},
+	{
+		comment: "You were awesome my car looks amazing. I would definitely recommend you to anyone.\n\nI was very pleased with my visit and the work done on my vehicle. I would definitely recommend you",
+		customerName: "Carol",
+		carMake: "BMW"
+	},
+	{
+		comment: "Perfect, other than I was hoping for text updates. That didn’t happen, but were very responsive to phone calls.",
+		customerName: "Andrew",
+		carMake: "Tesla"
+	},
+	{
+		comment: "This the second time I have use McClintons and their quality of work is very amazing. I would recommend them to anyone one in the need of Collision work.",
+		customerName: "Steve",
 		carMake: "Dodge"
 	},
 	{
-		comment: "The Crew did a wonderful job fixing my rear bumper after getting rear ended. I got the car back 3 days earlier than expected. Everything looks brand new! They all rock 🤘🏼",
-		customerName: "Daniel",
-		carMake: "Chevrolet"
-	},
-	{
-		comment: "They were very thorough and kept me informed of the progress. They completed the repairs a week ahead of schedule.",
-		customerName: "Lisa",
-		carMake: "Chevrolet"
-	},
-	{
-		comment: "I never dealt with auto damage before so not knowing what to expect it was a comfort to have Josh talk me through the ordeal.  Was such a good experience and felt the work would be excellent and am very happy.  \nAaron was great in shuttling us back home & again in delivering auto to us.  My husband is really happy too.\nThank...",
-		customerName: "Verna",
+		comment: "11/10\n\nthis was a very smooth process and i love how clear they were with me\n\nJonah is very clear and kind",
+		customerName: "Macy",
 		carMake: "Kia"
 	},
 	{
-		comment: "Thank you - great job.",
-		customerName: "Kevin",
+		comment: "Looks fantastic! All is working as it should mechanically and electrically. Really appreciated the texted updates, and also the phone calls. Thanks again for everyone’s diligence and hard work, especially over a holiday weekend 🙂",
+		customerName: "Bruce",
 		carMake: "Toyota"
 	},
+	{
+		comment: "Truck was made good as new and Mclinton was very easy to deal with. If needed I would certainly deal with them again.",
+		customerName: "Eric",
+		carMake: "Ford"
+	}
 ];
 
 export const siteContent = {
